@@ -1,0 +1,1630 @@
+{
+ "protocol": "results/newset_protocol.md",
+ "pairs": "real_pairs_extra",
+ "masks": "real_masks_extra",
+ "thr": 0.5,
+ "min_area": 0.0005,
+ "summary": {
+  "base@0.5": {
+   "n_change": 8,
+   "n_neg": 12,
+   "IoU": 0.04643385271281614,
+   "F1_tol3": 0.220383744677455,
+   "detect_n": 1,
+   "FP_n": 4,
+   "detect_rate": 0.125,
+   "FP_rate": 0.3333333333333333,
+   "AUROC": 0.6875,
+   "neg_none": 11,
+   "change_none": 4,
+   "r08_F1": 0.26366500285266214,
+   "r09_F1": 0.14824831438544311
+  },
+  "base2@0.5": {
+   "n_change": 8,
+   "n_neg": 12,
+   "IoU": 0.07033314732682457,
+   "F1_tol3": 0.20003585427405726,
+   "detect_n": 1,
+   "FP_n": 5,
+   "detect_rate": 0.125,
+   "FP_rate": 0.4166666666666667,
+   "AUROC": 0.6458333333333334,
+   "neg_none": 9,
+   "change_none": 4,
+   "r08_F1": 0.12389908350809412,
+   "r09_F1": 0.3269304722173292
+  },
+  "base3@0.5": {
+   "n_change": 8,
+   "n_neg": 12,
+   "IoU": 0.03217280783358377,
+   "F1_tol3": 0.16989133714420507,
+   "detect_n": 1,
+   "FP_n": 4,
+   "detect_rate": 0.125,
+   "FP_rate": 0.3333333333333333,
+   "AUROC": 0.6458333333333334,
+   "neg_none": 9,
+   "change_none": 4,
+   "r08_F1": 0.2678245143971824,
+   "r09_F1": 0.006669375055909469
+  },
+  "base4@0.5": {
+   "n_change": 8,
+   "n_neg": 12,
+   "IoU": 0.039493275724531714,
+   "F1_tol3": 0.19587500176336367,
+   "detect_n": 1,
+   "FP_n": 4,
+   "detect_rate": 0.125,
+   "FP_rate": 0.3333333333333333,
+   "AUROC": 0.6145833333333334,
+   "neg_none": 8,
+   "change_none": 5,
+   "r08_F1": 0.282006454614041,
+   "r09_F1": 0.05232258034556813
+  },
+  "base5@0.5": {
+   "n_change": 8,
+   "n_neg": 12,
+   "IoU": 0.10264046535182528,
+   "F1_tol3": 0.3388188423468567,
+   "detect_n": 3,
+   "FP_n": 5,
+   "detect_rate": 0.375,
+   "FP_rate": 0.4166666666666667,
+   "AUROC": 0.6979166666666666,
+   "neg_none": 8,
+   "change_none": 5,
+   "r08_F1": 0.4083793022603645,
+   "r09_F1": 0.22288474249101053
+  },
+  "ens@0.5": {
+   "n_change": 8,
+   "n_neg": 12,
+   "IoU": 0.039036803739558826,
+   "F1_tol3": 0.19991813175786405,
+   "detect_n": 1,
+   "FP_n": 4,
+   "detect_rate": 0.125,
+   "FP_rate": 0.3333333333333333,
+   "AUROC": 0.65625,
+   "neg_none": 9,
+   "change_none": 4,
+   "r08_F1": 0.26314931515632517,
+   "r09_F1": 0.09453282609376223
+  },
+  "ens+tta@0.5": {
+   "n_change": 8,
+   "n_neg": 12,
+   "IoU": 0.03915218894118781,
+   "F1_tol3": 0.20552572029615268,
+   "detect_n": 1,
+   "FP_n": 4,
+   "detect_rate": 0.125,
+   "FP_rate": 0.3333333333333333,
+   "AUROC": 0.65625,
+   "neg_none": 10,
+   "change_none": 4,
+   "r08_F1": 0.2622673677879087,
+   "r09_F1": 0.11095630780989264
+  }
+ },
+ "mean_sd_single": {
+  "IoU": [
+   0.058214709789916295,
+   0.02867039252443744
+  ],
+  "F1_tol3": [
+   0.22500095604118756,
+   0.06611444149668687
+  ],
+  "detect_n": [
+   1.4,
+   0.8944271909999159
+  ],
+  "FP_n": [
+   4.4,
+   0.5477225575051661
+  ],
+  "AUROC": [
+   0.6583333333333334,
+   0.03407380673707523
+  ],
+  "neg_none": [
+   9.0,
+   1.224744871391589
+  ],
+  "change_none": [
+   4.4,
+   0.5477225575051662
+  ]
+ },
+ "gt_area": {
+  "r08_door_02_A": 0.0013282273693791243,
+  "r08_floor_01_A": 0.0,
+  "r08_floor_02_A": 0.014009370144662803,
+  "r08_furniture_01_A": 0.03746975256151844,
+  "r08_wall_01_A": 0.019855940742309997,
+  "r08_wall_03_A": 0.0,
+  "r08_window_01_A": 0.01429190957428723,
+  "r09_floor_01_A": 0.0011220583004443608,
+  "r09_furniture_01_A": 0.01069230796893921,
+  "r09_wall_01_A": 0.00262184122014819
+ },
+ "per_pair": {
+  "base@0.5": [
+   {
+    "id": "r08_door_02_A",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 0.00010935465494791667,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0347985347985348,
+    "f1": 0.25393403750808363
+   },
+   {
+    "id": "r08_door_02_B",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 9.1552734375e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_01_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.00023523966471354166,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_floor_01_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0014101664225260417,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_02_A",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.0009180704752604166,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.05037129820166413,
+    "f1": 0.28673719176601004
+   },
+   {
+    "id": "r08_floor_02_B",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.07322311401367188,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_furniture_01_A",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.00013987223307291666,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.002778342481534187,
+    "f1": 0.024057631093985593
+   },
+   {
+    "id": "r08_furniture_01_B",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 2.6702880859375e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_01_A",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.0025418599446614585,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.12441045251752708,
+    "f1": 0.5636104862035719
+   },
+   {
+    "id": "r08_wall_01_B",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 4.8319498697916664e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_03_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 2.4159749348958332e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_wall_03_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_window_01_A",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.0014330546061197917,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.03144024685180552,
+    "f1": 0.1899856676916596
+   },
+   {
+    "id": "r08_window_01_B",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.000152587890625,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_floor_01_A",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.009198506673177084,
+    "none": false,
+    "n_detected": 3,
+    "kind": "change",
+    "iou": 0.008198757763975155,
+    "f1": 0.01767144893523612
+   },
+   {
+    "id": "r09_floor_01_B",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.003938039143880208,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_furniture_01_A",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0022493998209635415,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.0,
+    "f1": 0.0
+   },
+   {
+    "id": "r09_furniture_01_B",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0026880900065104165,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_wall_01_A",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 0.0003980000813802083,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.11947318908748825,
+    "f1": 0.4270734942210932
+   },
+   {
+    "id": "r09_wall_01_B",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 6.230672200520833e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   }
+  ],
+  "base2@0.5": [
+   {
+    "id": "r08_door_02_A",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 3.4332275390625e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.02586206896551724,
+    "f1": 0.2556390977443609
+   },
+   {
+    "id": "r08_door_02_B",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 9.663899739583333e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_01_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0002962748209635417,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_floor_01_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0018603006998697917,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_02_A",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.0003140767415364583,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0195492804778713,
+    "f1": 0.12440465792800723
+   },
+   {
+    "id": "r08_floor_02_B",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.07962671915690105,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_furniture_01_A",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.000110626220703125,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0029505528047208845,
+    "f1": 0.01574697173620458
+   },
+   {
+    "id": "r08_furniture_01_B",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_01_A",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.004007975260416667,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.014246397927796665,
+    "f1": 0.09204498743706532
+   },
+   {
+    "id": "r08_wall_01_B",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.00015131632486979166,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_03_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0002644856770833333,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_wall_03_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_window_01_A",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.0031522115071614585,
+    "none": false,
+    "n_detected": 3,
+    "kind": "change",
+    "iou": 0.022354694485842028,
+    "f1": 0.13165970269483257
+   },
+   {
+    "id": "r08_window_01_B",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.00392913818359375,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_floor_01_A",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.0025202433268229165,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.16707416462917685,
+    "f1": 0.32487651054070743
+   },
+   {
+    "id": "r09_floor_01_B",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.0023333231608072915,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_furniture_01_A",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0033721923828125,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0,
+    "f1": 0.0
+   },
+   {
+    "id": "r09_furniture_01_B",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0018971761067708333,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_wall_01_A",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 0.0008214314778645834,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.3106280193236715,
+    "f1": 0.6559149061112801
+   },
+   {
+    "id": "r09_wall_01_B",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 1.0172526041666666e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   }
+  ],
+  "base3@0.5": [
+   {
+    "id": "r08_door_02_A",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 0.00011698404947916667,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.020664869721473494,
+    "f1": 0.22292993630573246
+   },
+   {
+    "id": "r08_door_02_B",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 4.4504801432291664e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_01_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0001983642578125,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_floor_01_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.00128173828125,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_02_A",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.0008074442545572916,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.053140533212833255,
+    "f1": 0.290986762775601
+   },
+   {
+    "id": "r08_floor_02_B",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.07425435384114583,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_furniture_01_A",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.0004730224609375,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0023162912484474135,
+    "f1": 0.012897697998593806
+   },
+   {
+    "id": "r08_furniture_01_B",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_01_A",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.0029398600260416665,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.1438491431483723,
+    "f1": 0.6171933701657458
+   },
+   {
+    "id": "r08_wall_01_B",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.0002721150716145833,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_03_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_wall_03_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_window_01_A",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.0016009012858072917,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.035025254616212635,
+    "f1": 0.1951148047402392
+   },
+   {
+    "id": "r08_window_01_B",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.00016530354817708334,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_floor_01_A",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.025597890218098957,
+    "none": false,
+    "n_detected": 14,
+    "kind": "change",
+    "iou": 0.001907214037095313,
+    "f1": 0.003924490266240667
+   },
+   {
+    "id": "r09_floor_01_B",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.013239542643229166,
+    "none": false,
+    "n_detected": 5,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_furniture_01_A",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.005552927652994792,
+    "none": false,
+    "n_detected": 3,
+    "kind": "change",
+    "iou": 0.0,
+    "f1": 0.0
+   },
+   {
+    "id": "r09_furniture_01_B",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.007891337076822916,
+    "none": false,
+    "n_detected": 3,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_wall_01_A",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 2.6702880859375e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0004791566842357451,
+    "f1": 0.016083634901487738
+   },
+   {
+    "id": "r09_wall_01_B",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 7.883707682291667e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   }
+  ],
+  "base4@0.5": [
+   {
+    "id": "r08_door_02_A",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 0.00012842814127604166,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.04757548032936871,
+    "f1": 0.34259304783912686
+   },
+   {
+    "id": "r08_door_02_B",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 6.103515625e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_01_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.00019200642903645834,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_floor_01_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.001529693603515625,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_02_A",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.000797271728515625,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.05384615384615385,
+    "f1": 0.29620329439656234
+   },
+   {
+    "id": "r08_floor_02_B",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.037464141845703125,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_furniture_01_A",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.0002530415852864583,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.006475893402047874,
+    "f1": 0.031755187076661785
+   },
+   {
+    "id": "r08_furniture_01_B",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 8.900960286458334e-06,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_01_A",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.00231170654296875,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.11372624059191223,
+    "f1": 0.552043319294673
+   },
+   {
+    "id": "r08_wall_01_B",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.0003445943196614583,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_03_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 5.5948893229166664e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_wall_03_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_window_01_A",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.00140380859375,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.030381437275686502,
+    "f1": 0.18743742446318085
+   },
+   {
+    "id": "r08_window_01_B",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 2.4159749348958332e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_floor_01_A",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.0096588134765625,
+    "none": false,
+    "n_detected": 5,
+    "kind": "change",
+    "iou": 0.06200676437429538,
+    "f1": 0.12179663837510742
+   },
+   {
+    "id": "r09_floor_01_B",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.004547119140625,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_furniture_01_A",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.00598907470703125,
+    "none": false,
+    "n_detected": 2,
+    "kind": "change",
+    "iou": 0.0,
+    "f1": 0.0
+   },
+   {
+    "id": "r09_furniture_01_B",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.00551605224609375,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_wall_01_A",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 6.357828776041667e-06,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0019342359767891683,
+    "f1": 0.03517110266159696
+   },
+   {
+    "id": "r09_wall_01_B",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 0.0002606709798177083,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   }
+  ],
+  "base5@0.5": [
+   {
+    "id": "r08_door_02_A",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 0.0004819234212239583,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.3475378787878788,
+    "f1": 0.9019075581889554
+   },
+   {
+    "id": "r08_door_02_B",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 3.9418538411458336e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_01_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0003712972005208333,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_floor_01_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0007349650065104166,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_02_A",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.0011545817057291667,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.07771552503162842,
+    "f1": 0.36258609088679356
+   },
+   {
+    "id": "r08_floor_02_B",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.07842000325520833,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_furniture_01_A",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.0004793802897135417,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.005522071450217179,
+    "f1": 0.03068957172614078
+   },
+   {
+    "id": "r08_furniture_01_B",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 8.900960286458334e-06,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_01_A",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.0026219685872395835,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.12491263739754749,
+    "f1": 0.5611424833004363
+   },
+   {
+    "id": "r08_wall_01_B",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 9.028116861979167e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_03_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0003217061360677083,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_wall_03_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_window_01_A",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.00238037109375,
+    "none": false,
+    "n_detected": 2,
+    "kind": "change",
+    "iou": 0.03382213812677389,
+    "f1": 0.1855708071994962
+   },
+   {
+    "id": "r08_window_01_B",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.0014139811197916667,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_floor_01_A",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.015514373779296875,
+    "none": false,
+    "n_detected": 7,
+    "kind": "change",
+    "iou": 0.025956712672521958,
+    "f1": 0.052399592401253234
+   },
+   {
+    "id": "r09_floor_01_B",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.009049733479817709,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_furniture_01_A",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.00415802001953125,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0,
+    "f1": 0.0
+   },
+   {
+    "id": "r09_furniture_01_B",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.006532033284505208,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_wall_01_A",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 0.0005696614583333334,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.2056567593480345,
+    "f1": 0.6162546350717784
+   },
+   {
+    "id": "r09_wall_01_B",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 9.663899739583333e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   }
+  ],
+  "ens@0.5": [
+   {
+    "id": "r08_door_02_A",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 6.993611653645833e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.03777148253068933,
+    "f1": 0.29357798165137616
+   },
+   {
+    "id": "r08_door_02_B",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 5.7220458984375e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_01_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.00020599365234375,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_floor_01_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0011647542317708333,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_02_A",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.0007158915201822916,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.04786463988418386,
+    "f1": 0.2811869511135037
+   },
+   {
+    "id": "r08_floor_02_B",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.07358932495117188,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_furniture_01_A",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.00010935465494791667,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.0028486163863266412,
+    "f1": 0.01647788096692654
+   },
+   {
+    "id": "r08_furniture_01_B",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_01_A",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.0022150675455729165,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.10887868350554918,
+    "f1": 0.533583313803609
+   },
+   {
+    "id": "r08_wall_01_B",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.00010553995768229167,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_03_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 5.086263020833333e-06,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_wall_03_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_window_01_A",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.0014127095540364583,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.032171805799281354,
+    "f1": 0.19092044824621024
+   },
+   {
+    "id": "r08_window_01_B",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.00013605753580729166,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_floor_01_A",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.009969075520833334,
+    "none": false,
+    "n_detected": 3,
+    "kind": "change",
+    "iou": 0.033412322274881515,
+    "f1": 0.0678021899774455
+   },
+   {
+    "id": "r09_floor_01_B",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.0043182373046875,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_furniture_01_A",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0033632914225260415,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.0,
+    "f1": 0.0
+   },
+   {
+    "id": "r09_furniture_01_B",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0036570231119791665,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_wall_01_A",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 0.00012969970703125,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.04934687953555878,
+    "f1": 0.21579628830384118
+   },
+   {
+    "id": "r09_wall_01_B",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 1.7801920572916668e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   }
+  ],
+  "ens+tta@0.5": [
+   {
+    "id": "r08_door_02_A",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 3.6875406901041664e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.027777777777777776,
+    "f1": 0.27295285359801486
+   },
+   {
+    "id": "r08_door_02_B",
+    "space": "r08",
+    "memo": "테이프 조각",
+    "area": 6.103515625e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_01_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.00022633870442708334,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_floor_01_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0011469523111979167,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_floor_02_A",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.00078582763671875,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.05179426918557353,
+    "f1": 0.30177087305804756
+   },
+   {
+    "id": "r08_floor_02_B",
+    "space": "r08",
+    "memo": "물 얼룩",
+    "area": 0.07268905639648438,
+    "none": false,
+    "n_detected": 2,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_furniture_01_A",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 8.392333984375e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.002136389840279426,
+    "f1": 0.012466387282680545
+   },
+   {
+    "id": "r08_furniture_01_B",
+    "space": "r08",
+    "memo": "포스트잇 조각",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_01_A",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 0.002040863037109375,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.10084248149093694,
+    "f1": 0.5312426646636309
+   },
+   {
+    "id": "r08_wall_01_B",
+    "space": "r08",
+    "memo": "보드마커 낙서",
+    "area": 7.883707682291667e-05,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_wall_03_A",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "bright_A"
+   },
+   {
+    "id": "r08_wall_03_B",
+    "space": "r08",
+    "memo": "밝기: 조명 일부 끔",
+    "area": 0.0,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r08_window_01_A",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.0014216105143229167,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.03336120401337793,
+    "f1": 0.19290406033716959
+   },
+   {
+    "id": "r08_window_01_B",
+    "space": "r08",
+    "memo": "물 자국",
+    "area": 0.00017674763997395834,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_floor_01_A",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.008494059244791666,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.029123571039738703,
+    "f1": 0.059950351506426906
+   },
+   {
+    "id": "r09_floor_01_B",
+    "space": "r09",
+    "memo": "커피 가루",
+    "area": 0.0036468505859375,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_furniture_01_A",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0032297770182291665,
+    "none": false,
+    "n_detected": 1,
+    "kind": "change",
+    "iou": 0.0,
+    "f1": 0.0
+   },
+   {
+    "id": "r09_furniture_01_B",
+    "space": "r09",
+    "memo": "휴지 조각",
+    "area": 0.0033060709635416665,
+    "none": false,
+    "n_detected": 1,
+    "kind": "neg",
+    "neg_type": "same_B"
+   },
+   {
+    "id": "r09_wall_01_A",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 0.00018056233723958334,
+    "none": true,
+    "n_detected": 0,
+    "kind": "change",
+    "iou": 0.06818181818181818,
+    "f1": 0.27291857192325103
+   },
+   {
+    "id": "r09_wall_01_B",
+    "space": "r09",
+    "memo": "포스트잇 조각",
+    "area": 8.900960286458334e-06,
+    "none": true,
+    "n_detected": 0,
+    "kind": "neg",
+    "neg_type": "same_B"
+   }
+  ]
+ },
+ "sec_load": 6.94789457321167,
+ "sec_infer": 31.147573471069336
+}

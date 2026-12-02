@@ -1,0 +1,16 @@
+# 변화 탐지 파이프라인 (.venv): synth_damage / train_change / predict_change / eval_real / baselines / make_tables
+# Python 3.12.3, CUDA 12.8 빌드 (RTX 3060 Ti 8GB에서 사용). 2026-11-29 기준 설치 버전.
+# 설치: uv venv .venv --python 3.12 && uv pip install --python .venv/bin/python -r requirements-detect.txt \
+#         --extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.24.1      # SegFormer(MiT-b2) 인코더, DINOv2·SAM 3 베이스라인
+accelerate==1.16.0
+huggingface_hub==2.5.0
+safetensors==0.8.0
+tokenizers==0.23.3
+numpy==2.5.4
+opencv-python-headless==5.1.0.95
+pillow==13.0.0
+# 선택: HEIC 사진 가져오기(import_photos.py, import_pairs.py)에만 필요. 현재 .venv에는 설치되어 있지 않음.
+# pillow-heif

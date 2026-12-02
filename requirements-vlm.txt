@@ -1,0 +1,17 @@
+# 리포트 생성 파이프라인 (.venv-vlm): train_vlm / eval_vlm / vlm_metrics / run_vlm.sh / privacy_prep / fill_cards
+# Python 3.12.3, CUDA 12.8 빌드. 2026-11-29 기준 설치 버전. 모델: Qwen/Qwen3-VL-2B-Instruct (4bit NF4 + LoRA)
+# 설치: uv venv .venv-vlm --python 3.12 && uv pip install --python .venv-vlm/bin/python -r requirements-vlm.txt \
+#         --extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0
+torchvision==0.26.0
+transformers==5.24.1
+accelerate==1.16.0
+peft==0.22.0
+bitsandbytes==0.50.2
+huggingface_hub==2.5.0
+safetensors==0.8.0
+tokenizers==0.23.3
+qwen-vl-utils==0.0.14
+numpy==2.5.4
+opencv-python-headless==5.1.0.95   # report_facts.py (마스크 성분 계산)
+pillow==13.0.0
